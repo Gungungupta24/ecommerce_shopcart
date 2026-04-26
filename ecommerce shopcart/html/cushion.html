@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autumn Winter Collection 2024</title>
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .hero {
+      background: url('../images/heroimg.gif') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    .container{
+        height: 270px;
+    }
+    .trend-item img {
+      max-width: 100%;
+      height: auto;
+    }
+    .trend-title {
+      font-size: 1.2rem;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    .brands img {
+      max-height: 50px;
+      margin: 10px;
+    }
+    .col-md-4 {
+        width: 200px;
+        cursor: pointer;
+        display: block;
+        position: relative;
+        left: 45.8875px;
+        top:45.8875px;
+
+    }
+    .mb-4{
+        text-align: left;
+    }
+    .brand-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .brand-card img {
+      width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+    .brand-card .btn {
+      width: 100%;
+    }
+    .carousel-inner img {
+      width: 100%;
+      height: auto;
+    }
+    .discount-section {
+      background-color: #f8f9fa;
+      padding: 20px;
+    }
+    .discount-section .text {
+      position: absolute;
+      top: 20%;
+      right: 10%;
+      text-align: center;
+      color: #333;
+    }
+    .discount-section .text h4 {
+      font-size: 2rem;
+      margin-bottom: 0;
+    }
+    .discount-section .text .btn {
+      margin-top: 10px;
+    }
+    .brand-carousel img {
+      width: 80%;
+      height: auto;
+      margin: auto;
+    }
+    .brand-carousel .btn {
+      width: 80%;
+      margin-top: 10px;
+    }
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-color: black;
+    }
+    .imgstyle img{
+      height: 300px;
+      width: 300px;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #007bff;
+    }
+    .navbar{
+      height: 70px;
+    }
+    .navbar-nav{
+     gap: 30px;
+    }
+    .nav-link{
+      color:#000;
+      font-weight: 400;
+      font-size: 25px;
+    }
+    .nav-item{
+      padding-bottom: 30px;
+    }
+    body{
+      overflow-x:hidden;
+    }
+    .cart-icon {
+    position: relative;
+    cursor: pointer;
+    }
+
+.cart-icon i {
+    font-size: 1.5rem;
+    color:  #3498db;
+}
+
+#cart-count {
+    position: absolute;
+    bottom: 15px;
+    left: 19px;
+    background-color:  #2980b9;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.signin a{
+    color: black;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+.user{
+    display: flex;
+   gap: 20px;
+   margin-left: 50px;
+}
+footer{
+    margin-top: 80px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 15px;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    font-size: 15px;
+    text-align: center;
+} 
+.pages{
+    padding-top: 25px;
+}  
+.copyright{
+     padding-top: 5px;       
+}  
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow">
+    <div class="container">
+      <!-- Left-side brand -->
+      <a class="navbar-brand" href="#">ShopCart</a>
+      <!-- Navbar toggler for mobile view -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Centered navbar links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="#">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="aboutus.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="contactus.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+  
+      <div class="user">
+        <div class="signin">
+         <a href="signin.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+        </div>
+    </div>
+  </nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    
+  </div>
+</section>
+
+<!-- Trends of the Season -->
+<section class="trends py-5">
+  <div class="container2">
+    <h3 class="text-center mb-4">Trends of the Season</h3>
+    <div class="row text-center">
+      <!-- Trend 1 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Kids_Furnishings._SS400_QL85_.jpg" alt="Kids Furnishings">
+        <!-- <p class="trend-title">Kids Furnishings</p> -->
+      </div>
+      <!-- Trend 2 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Peach_Fuzz._SS400_QL85_.jpg" alt="Peach Fuzz">
+        <!-- <p class="trend-title">Peach Fuzz</p> -->
+      </div>
+      <!-- Trend 3 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/India_Inspired._SS400_QL85_.jpg" alt="India Inspired">
+        <!-- <p class="trend-title">India Inspired</p> -->
+      </div>
+    <!-- </div> -->
+    <!-- <div class="row text-center mt-4"> -->
+      <!-- Trend 4 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Cotton_Edit._SS400_QL85_.jpg" alt="Cotton Edit">
+        <!-- <p class="trend-title">Cotton Edit</p> -->
+      </div>
+      <!-- Trend 5 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Bohemian-styling-REVISED._SS400_QL85_.jpg" alt="Bohemian Styling">
+        <!-- <p class="trend-title">Bohemian Styling</p> -->
+      </div>
+      <!-- Trend 6 -->
+      <div class="col-md-4 trend-item">
+        <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Evergreen-Florals-REVISED._SS400_QL85_.jpg" alt="Evergreen Florals">
+        <!-- <p class="trend-title">Evergreen Florals</p> -->
+      <!-- </div> -->
+    </div>
+  </div>
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+  <section class="py-5">
+    <div class="custom-container">
+      <h3 class="text-center mb-4">Best of Furnishing Brands</h3>
+      <div id="brandCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row text-center">
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Status._SS400_QL85_.jpg" alt="Brand 1">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Layers._SS400_QL85_.jpg" alt="Brand 2">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Solimo._SS400_QL85_.jpg" alt="Brand 3">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/BSB_Home._SS400_QL85_.jpg" alt="Brand 4">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row text-center">
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Cortina._SS400_QL85_.jpg" alt="Brand 5">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/My_Armor._SS400_QL85_.jpg" alt="Brand 6">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Fovera._SS400_QL85_.jpg" alt="Brand 7">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Himeya._SS400_QL85_.jpg" alt="Brand 8">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row text-center">
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/VAS._SS400_QL85_.jpg" alt="Brand 9">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/UMI._SS400_QL85_.jpg" alt="Brand 10">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/HOQ._SS400_QL85_.jpg" alt="Brand 11">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+              <div class="col-3">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Hokipo._SS400_QL85_.jpg" alt="Brand 12">
+                <button class="btn btn-outline-primary btn-sm">Shop Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#brandCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#brandCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  
+   
+  <div class="container py-5 border" style="background-color: white; margin-top: 10px;">
+    <h2 class="text-center mb-4" style="font-weight: 600;">Shop by Brands</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-3">
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Spaces_Drape_Story._CB559060649_.jpg" class="card-img-top" alt="String Lights">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Spaces._CB559060649_.jpg" class="card-img-top" alt="Pendant Lights">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Recrom._CB559060649_.jpg" class="card-img-top" alt="Wall Lamps">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Raymond_Home._CB559060649_.jpg" class="card-img-top" alt="Home Lamps">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/MyTrident._CB559060649_.jpg" class="card-img-top" alt="Light Fixtures">
+            </div>
+        </div>
+       
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/HFRevamp/Bombay_Dyeing._CB559060649_.jpg" class="card-img-top" alt="Night Lamps">
+            </div>
+        </div>
+    </div> 
+    </div> 
+
+
+  <div class="container mt-5 border">
+    <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Images -->
+        <div class="carousel-inner ">
+            <div class="carousel-item active imgstyle">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/PD24/Teaser/Bianca_Final._SX3000_QL85_.jpg" class="d-block w-100" alt="Image 1">
+            </div>
+            <div class="carousel-item imgstyle">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/MAYART2024/Welspun_-_PC._CB557960765_.jpg" class="d-block w-100" alt="Image 2">
+            </div>
+            <div class="carousel-item imgstyle">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/MAYART2024/King_999_AZ_Prime_Day_Banner_1242x450._CB569279748_.jpg" class="d-block w-100" alt="Image 3">
+            </div>
+            
+            <div class="carousel-item imgstyle">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/stoaparis/image_-_1._CB562453757_.png" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item imgstyle">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/MAYART2024/DDecor_-_PC._CB557960765_.jpg" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item imgstyle">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/TS/Rakhi/Trident_Web_banner._CB567724128_.jpg" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item imgstyle">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/MAYART2024/StoryHome_Monsoon_Banner_1500x300_1._CB554496565_.jpg" class="d-block w-100" alt="Image 3">
+            </div>
+        </div>
+
+        <!-- Left and Right Arrows -->
+        <button class="carousel-control-prev arrow-background" type="button" data-bs-target="#customCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next arrow-background" type="button" data-bs-target="#customCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      </div>
+  <!-- Footer -->
+  <footer>
+    <div class="foot-panel1">Back to Top </div>
+    <div class="foot-panel2">
+      <ul>
+        <p>Get to Know Us</p>
+          <a>Get to Know Us</a>
+          <a>About Shopcart</a>
+          <a>Careers</a>
+          <a>Press Releases</a>
+      </ul>
+      <ul>
+        <p>Connect with Us</p>
+       <a> Facebook</a>
+        <a>Twitter</a>
+        <a>Instagram</a>
+      </ul>
+      <ul>
+        <p>Make Money with Us</p>
+         <a>Sell on Shopcart</a>
+          <a>Sell under Shopcart Accelerator</a>
+          <a>Protect and Build Your Brand</a>
+          <a>Shopcart Global Selling</a>
+          <a>Become an Affiliate</a>
+          <a>Fulfilment by Shopcart</a>
+          <a>Advertise Your Products</a>
+      </ul>
+      <ul>
+       <p> Let Us Help You</p>
+          <a>Your Account</a>
+          <a>Returns Centre</a>
+          <a>Recalls and Product Safety Alerts</a>
+          <a>100% Purchase Protection</a>
+          <a>Shopcart App Download</a>
+          <a>Help</a>
+      </ul>
+    </div>
+  
+   <div class="foot-panel3">
+    <div class="logo">
+      <h1 style="color: white;"><b>shop</b>cart</h1>
+    </div>
+   </div>
+   <div class="foot-panel4">
+    <div class="pages">
+      <a>Conditions of Use & Sale</a>
+      <a>Privacy Notice</a>
+      <a>Interest-Based Ads</a>
+    </div>
+    <div class="copyright">
+      © 1996-2024, ShopCart.com, Inc. or its affiliates
+    </div>
+   </div>
+   </footer>
+  
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

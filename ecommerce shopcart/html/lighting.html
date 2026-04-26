@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopCart</title>
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .navbar-brand {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #007bff;
+    }
+    .navbar{
+      height: 70px;
+    }
+    .navbar-nav{
+     gap: 30px;
+    }
+    .nav-link{
+      color:#000;
+      font-weight: 400;
+      font-size: 25px;
+    }
+    .nav-item{
+      padding-bottom: 30px;
+    }
+    body{
+      overflow-x:hidden;
+    }
+    .cart-icon {
+    position: relative;
+    cursor: pointer;
+    }
+
+.cart-icon i {
+    font-size: 1.5rem;
+    color:  #3498db;
+}
+
+#cart-count {
+    position: absolute;
+    bottom: 15px;
+    left: 19px;
+    background-color:  #2980b9;
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 2px 6px;
+    border-radius: 50%;
+}
+.signin a{
+    color: black;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+.user{
+    display: flex;
+   gap: 20px;
+   margin-left: 50px;
+}
+.border{
+  width: 100%;
+  border: 2px solid whitesmoke;
+  background-color: whitesmoke;
+}
+.carousel-indicators button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  color: gray; /* Default dot color */
+  transition: all 0.3s;
+ }
+.carousel-indicators .active {
+  width: 12px;
+  height: 12px;
+  background-color: black; 
+  /* border-radius: 50%; */
+}
+.carousel-indicators {
+  position: relative;
+  margin-top: 15px; /* Space below the carousel for dots */
+}
+#customCarousel{
+  margin-left: 200px;
+  margin-right: 100px;
+}
+ .item2 {
+  display: flex;
+  justify-content: space-between;
+ }
+.seccard img {
+  height: 150px;
+  object-fit: cover;
+}
+.body2 {
+   text-align: center;
+}
+.seccard{
+  flex: 1 1 calc(25%-20px);
+  /* margin: 0 10px; */
+  max-width: calc(25%-20px);
+}
+.carousel-control-prev-icon,
+  .carousel-control-next-icon {
+  background-color: #000;
+  border-radius: 50%;
+}
+.stars {
+ display: inline-flex;
+ font-size: 30px;
+ position: relative;
+}
+.stars .star {
+  color: gray;
+  position: relative;
+}
+.stars .star.filled {
+  color: rgb(255, 153, 0);
+ }
+ .stars .star.half::before {
+  content: '\2605'; /* Unicode for filled star */
+  color: rgb(255, 153, 0);
+  position: absolute;
+  width: 50%;
+  overflow: hidden;
+  display: inline-block;
+ }
+ footer{
+    margin-top: 30px;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 15px;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel3{
+    background-color: #222f3d;
+    border-top: 0.5px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    height: 80px;
+    font-size: 15px;
+    text-align: center;
+} 
+.pages{
+    padding-top: 25px;
+}  
+.copyright{
+     padding-top: 5px;       
+}
+   
+</style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow">
+    <div class="container">
+      <!-- Left-side brand -->
+      <a class="navbar-brand" href="#">ShopCart</a>
+      <!-- Navbar toggler for mobile view -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- Centered navbar links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="#">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="aboutus.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link custom-nav-link" href="contactus.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+  
+      <div class="user">
+        <div class="signin">
+         <a href="signin.html"><i class="fa-solid fa-user"></i></a>
+        </div>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+        </div>
+    </div>
+  </nav>
+
+<!-- box1 -->
+  <div class="container mt-5 shadow border box1" style=" background-color: white;">
+    <div class="card mx-auto no-gap" style="width: 1500px; ">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_Header_Mob_3000x700.gif" class="card-img-top" alt="Sample Image"
+      style="max-width:1500px; display:block; margin:0 auto;">
+    </div>
+</div>
+
+
+<!-- box2 -->
+  <div class="container mt-5 border">
+    <div id="customCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Images -->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Power-Cut-Essentials-_PC_3000x700._CB583202234_.gif" class="d-block w-100" alt="Image 1">
+            </div>
+            <div class="carousel-item">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Jaquar-Lighting_PC_3000x700_revised._CB581982559_.gif" class="d-block w-100" alt="Image 2">
+            </div>
+            <div class="carousel-item">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Philips_PC_3000x700._CB583202234_.gif" class="d-block w-100" alt="Image 3">
+            </div>
+            
+            <div class="carousel-item">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Halonix_PC_3000x700._CB583202234_.gif" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Wipro_PC_3000x700._CB583202658_.gif" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Crompton_PC_3000x700._CB583202234_.gif" class="d-block w-100" alt="Image 3">
+            </div>
+            <div class="carousel-item">
+              <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Lighting_SubHeader_Philips_PC_3000x700._CB583202234_.gif" class="d-block w-100" alt="Image 3">
+            </div>
+        </div>
+
+        <!-- Left and Right Arrows -->
+        <button class="carousel-control-prev arrow-background" type="button" data-bs-target="#customCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next arrow-background" type="button" data-bs-target="#customCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+        <!-- Dots Below the Images -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="0" class="active" aria-current="true" ></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="1" ></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="3"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="4"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="5"></button>
+          <button type="button" data-bs-target="#customCarousel" data-bs-slide-to="6"></button>
+          
+        </div>
+     </div>
+  </div>
+<!-- </div> -->
+
+
+
+
+<!-- box3 -->
+  <div class="container py-5 border" style="background-color: white; margin-top: 10px;">
+    <h2 class="text-center mb-4" style="font-weight: 600;">Decorative Lightings | Up to 30% off</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-3">
+        <!-- String Lights -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/String-Lights._SS400_QL85_.jpg" class="card-img-top" alt="String Lights">
+                <div class="card-body">
+                    <h5 class="card-title">String Lights</h5>
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Pendant Lights -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Pendant-Lights._SS400_QL85_.jpg" class="card-img-top" alt="Pendant Lights">
+                <div class="card-body">
+                    <h5 class="card-title">Pendant Lights</h5>
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Wall Lamps -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Wall-Lamps._SS400_QL85_.jpg" class="card-img-top" alt="Wall Lamps">
+                <div class="card-body">
+                    <h5 class="card-title">Wall Lamps</h5>
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Home Lamps -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Home-Lamp-new._SS400_QL85_.jpg" class="card-img-top" alt="Home Lamps">
+                <div class="card-body">
+                    <h5 class="card-title">Home Lamps</h5>
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Light Fixtures -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Light-Fixtures-new._SS400_QL85_.jpg" class="card-img-top" alt="Light Fixtures">
+                <div class="card-body">
+                    <h5 class="card-title">Light Fixtures</h5>
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Night Lamps -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Night-Lamps_1._SS400_QL85_.jpg" class="card-img-top" alt="Night Lamps">
+                <div class="card-body">
+                    <h5 class="card-title">Night Lamps</h5>
+                    <p class="card-text">Shop now</p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+ 
+<!-- box4 -->
+  <div class="container py-5 border" style="background-color: white; margin-top: 10px;">
+    <h2 class="text-center mb-4" style="font-weight: 600;">Lighting Essentials | Up to 60% off</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-3">
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/DOWNLIGHTSrevised._SS400_QL85_.jpg" class="card-img-top" alt="String Lights">
+                <div class="card-body">
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/LED-BULBS._SS400_QL85_.jpg" class="card-img-top" alt="Pendant Lights">
+                <div class="card-body">
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/STUDY-LAMPS._SS400_QL85_.jpg" class="card-img-top" alt="Wall Lamps">
+                <div class="card-body">
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/EmergencyLightsTorches._SS400_QL85_.jpg" class="card-img-top" alt="Home Lamps">
+                <div class="card-body">
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/VALUE-LED._SS400_QL85_.jpg" class="card-img-top" alt="Light Fixtures">
+                <div class="card-body">
+                    <p class="card-text">Swipe for more</p>
+                </div>
+            </div>
+        </div>
+        <!-- Night Lamps -->
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Battensrevised._SS400_QL85_.jpg" class="card-img-top" alt="Night Lamps">
+                <div class="card-body">
+                    <p class="card-text">Shop now</p>
+                </div>
+            </div>
+        </div>
+    </div> 
+   </div>      
+
+ <!-- box5 -->
+   <div class="container py-5 border" style="background-color: white; margin-top: 10px;">
+    <h2 class="text-center mb-4" style="font-weight: 600;">Shop Top Brands</h2>
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-3">
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Wipro._SS400_QL85_.jpg" class="card-img-top" alt="String Lights">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Philips._SS400_QL85_.jpg" class="card-img-top" alt="Pendant Lights">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Halonix._SS400_QL85_.jpg" class="card-img-top" alt="Wall Lamps">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Cromption._SS400_QL85_.jpg" class="card-img-top" alt="Home Lamps">
+            </div>
+        </div>
+        
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Havels._SS400_QL85_.jpg" class="card-img-top" alt="Light Fixtures">
+            </div>
+        </div>
+       
+        <div class="col">
+            <div class="card text-center">
+                <img src="https://m.media-amazon.com/images/G/31/IMG20/Home/2024/Lightingstore/Goldemedal._SS400_QL85_.jpg" class="card-img-top" alt="Night Lamps">
+            </div>
+        </div>
+    </div> 
+    </div> 
+
+<!-- box6 -->
+<div class="container py-5 border" style="background-color: white; margin-top: 10px;">
+  <h2 class="text-center mb-4" style="font-weight: 600;">Lighting Essentials | Up to 60% off</h2>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-6 g-3">
+      
+      <div class="col">
+          <div class="card text-center" style="height: 360px; padding-top: 55px;">
+              <img src="https://m.media-amazon.com/images/I/51zPqa+ZnTL.AC_SX250.jpg" class="card-img-top" alt="String Lights">
+              <div class="card-body">
+                  <p class="card-text">Quace</p>
+                  <div class="stars">
+                    <span class="star filled">&#9733;</span> 
+                     <span class="star filled">&#9733;</span> 
+                    <span class="star filled">&#9733;</span> 
+                     <span class="star filled">&#9733;</span> 
+                     <span class="star">&#9733;</span>        
+                  </div> 
+                  <p class="card-text">
+                  <strong>₹79</strong> <del>₹499</del> (84% off)<br>
+                  <span class="badge bg-danger">Limited time deal</span>
+                  </p>
+               </div>
+          </div>
+      </div> 
+       
+      <div class="col">
+          <div class="card text-center" style="height: 360px;padding-top: 50px;">
+              <img src="https://m.media-amazon.com/images/I/51hS9vaWbEL.AC_SX250.jpg" class="card-img-top" alt="Pendant Lights">
+              <div class="card-body">
+                  <p class="card-text">Desidiya</p>
+                  <div class="stars">
+                    <span class="star filled">&#9733;</span> 
+                     <span class="star filled">&#9733;</span> 
+                    <span class="star filled">&#9733;</span> 
+                     <span class="star filled">&#9733;</span> 
+                     <span class="star half">&#9733;</span>        
+                  </div> 
+                  <p class="card-text">
+                  <strong>₹430</strong> <del>₹7,999</del> (95% off)<br>
+                  <span class="badge bg-danger">Limited time deal</span>
+                  </p>
+              </div>
+          </div>
+      </div>
+      
+      <div class="col">
+        <div class="card text-center" style="height: 360px;padding-top: 15px;">
+            <img src="https://m.media-amazon.com/images/I/51ksI2i2tNL.AC_SX250.jpg" class="card-img-top" alt="Pendant Lights">
+            <div class="card-body">
+                <p class="card-text">Crompton</p>
+                <div class="stars">
+                  <span class="star filled">&#9733;</span> 
+                   <span class="star filled">&#9733;</span> 
+                  <span class="star filled">&#9733;</span> 
+                   <span class="star filled ">&#9733;</span> 
+                   <span class="star">&#9733;</span>        
+                </div> 
+                <p class="card-text">
+                <strong>₹139</strong> <del>₹700</del> (80% off)<br>
+                <span class="badge bg-danger">Limited time deal</span>
+                </p>
+            </div>
+        </div>
+    </div>
+      
+      
+       
+      <div class="col">
+        <div class="card text-center" style="height: 360px; padding-top: 55px;">
+            <img src="https://m.media-amazon.com/images/I/51PSyPk+IKL.AC_SX250.jpg" class="card-img-top" alt="Pendant Lights">
+            <div class="card-body">
+                <p class="card-text">Gesto</p>
+                <div class="stars">
+                  <span class="star filled">&#9733;</span> 
+                   <span class="star filled">&#9733;</span> 
+                  <span class="star filled">&#9733;</span> 
+                   <span class="star half">&#9733;</span> 
+                   <span class="star">&#9733;</span>        
+                </div> 
+                <p class="card-text">
+                <strong>₹474</strong> <del>₹1,999</del> (76% off)<br>
+                <span class="badge bg-danger">Limited time deal</span>
+                </p>
+            </div>
+        </div>
+    </div>
+       
+      
+    <div class="col">
+      <div class="card text-center" style="height: 360px;">
+          <img src="https://m.media-amazon.com/images/I/51rDC4dh2ZL.AC_SX250.jpg" class="card-img-top" alt="Pendant Lights">
+          <div class="card-body">
+              <p class="card-text">Desidiya</p>
+              <div class="stars">
+                <span class="star filled">&#9733;</span> 
+                 <span class="star filled">&#9733;</span> 
+                <span class="star filled">&#9733;</span> 
+                 <span class="star filled">&#9733;</span> 
+                 <span class="star">&#9733;</span>        
+              </div> 
+              <p class="card-text">
+              <strong>₹279</strong> <del>₹999</del> (72% off)<br>
+              <span class="badge bg-danger">Limited time deal</span>
+              </p>
+          </div>
+      </div>
+  </div>
+      
+
+  <div class="col">
+    <div class="card text-center" style="height: 360px;" >
+        <img src="https://m.media-amazon.com/images/I/51M-0OzscIL.AC_SX250.jpg" class="card-img-top" alt="Pendant Lights">
+        <div class="card-body">
+            <p class="card-text">Desidiya</p>
+            <div class="stars">
+              <span class="star filled">&#9733;</span> 
+               <span class="star filled">&#9733;</span> 
+              <span class="star filled">&#9733;</span> 
+               <span class="star filled">&#9733;</span> 
+               <span class="star">&#9733;</span>        
+            </div> 
+            <p class="card-text">
+            <strong>₹398</strong> <del>₹1,999</del> (80% off)<br>
+            <span class="badge bg-danger">Limited time deal</span>
+            </p>
+        </div>
+    </div>
+</div>
+  </div> 
+ </div> 
+
+
+ <!-- box7 -->
+
+ <div class="container mt-5 shadow border" style="background-color: white;">
+  <div class="card mx-auto no-gap" style="width: 1500px; ">
+    <img src="https://images-eu.ssl-images-amazon.com/images/G/31/Local/Jupiter24/Ingreess/Lights_PC.gif" class="card-img-top" alt="Sample Image"
+    style="max-width:1500px; display:block; margin:0 auto;">
+  </div>
+</div>
+
+
+<footer>
+  <div class="foot-panel1">Back to Top </div>
+  <div class="foot-panel2">
+    <ul>
+      <p>Get to Know Us</p>
+        <a>Get to Know Us</a>
+        <a>About Shopcart</a>
+        <a>Careers</a>
+        <a>Press Releases</a>
+    </ul>
+    <ul>
+      <p>Connect with Us</p>
+     <a> Facebook</a>
+      <a>Twitter</a>
+      <a>Instagram</a>
+    </ul>
+    <ul>
+      <p>Make Money with Us</p>
+       <a>Sell on Shopcart</a>
+        <a>Sell under Shopcart Accelerator</a>
+        <a>Protect and Build Your Brand</a>
+        <a>Shopcart Global Selling</a>
+        <a>Become an Affiliate</a>
+        <a>Fulfilment by Shopcart</a>
+        <a>Advertise Your Products</a>
+    </ul>
+    <ul>
+     <p> Let Us Help You</p>
+        <a>Your Account</a>
+        <a>Returns Centre</a>
+        <a>Recalls and Product Safety Alerts</a>
+        <a>100% Purchase Protection</a>
+        <a>Shopcart App Download</a>
+        <a>Help</a>
+    </ul>
+  </div>
+
+ <div class="foot-panel3">
+  <div class="logo">
+    <h1 style="color: white;"><b>shop</b>cart</h1>
+  </div>
+ </div>
+ <div class="foot-panel4">
+  <div class="pages">
+    <a>Conditions of Use & Sale</a>
+    <a>Privacy Notice</a>
+    <a>Interest-Based Ads</a>
+  </div>
+  <div class="copyright">
+    © 1996-2024, ShopCart.com, Inc. or its affiliates
+  </div>
+ </div>
+ </footer>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

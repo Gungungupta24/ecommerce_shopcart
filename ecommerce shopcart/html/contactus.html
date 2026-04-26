@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Shopcart</title>
+    <link rel="stylesheet" href="../css/contactus.css"> 
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<div class="contact-container">
+
+    <h2>Get in Touch with Us</h2>
+
+    <div class="contact-details">
+        <div>
+            <h3>Customer Support</h3>
+            <p>Email: support@shopcart.com</p>
+            <p>Phone: +91 1234567892</p>
+        </div>
+        <div>
+            <h3>Business Inquiries</h3>
+            <p>Email: business@shopcart.com</p>
+            <p>Phone: +91 1234567891</p>
+        </div>
+        <div>
+            <h3>Our Address</h3>
+            <p>123 Shopcart,</p>
+            <p>Ghaziabad, Uttar Pradesh, 201206</p>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h3>Contact Form</h3>
+        <form action="" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit" id="btn">Send Message</button>
+        </form>
+    </div>
+
+</div>
+
+<script>
+      const formContainer = document.querySelector(".login-container");
+  formContainer.innerHTML = `
+    <div class="alert alert-success text-center p-4">
+      <h3 class="mb-3">Login Successful!</h3>
+      <p>Welcome, ${email}!</p>
+    </div>`;
+
+</script>
+</body>
+</html>

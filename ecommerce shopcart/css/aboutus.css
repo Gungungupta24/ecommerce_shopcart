@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 15px 0;
+    text-align: center;
+}
+
+main {
+    padding: 40px;
+    background-color: #fff;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-us-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.about-us-text, .about-us-image {
+    flex: 1;
+}
+
+.about-us-image img {
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.mission, .values {
+    margin-top: 50px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: white;
+    color: #333;
+    padding: 20px 0;
+    text-align: center;
+}

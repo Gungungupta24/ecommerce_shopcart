@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    overflow-x: hidden;
+}
+.category{
+    margin-top: 80px;
+    width: max-content;
+    height: 200px;
+    margin-left: 110px;
+    display: flex;
+    gap: 12px;
+    /* overflow-x: hidden;  */
+}
+img{
+    width: 120px;
+    height: 120px;
+}
+h2{
+    padding-left: 25px;
+}
+/* .border1{
+    overflow-x: hidden;
+} */
+.border1:hover{
+    border: 1px solid blue;
+}
+.saving-alert{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 110px; 
+    background-color: lightgrey; 
+    margin-top: 20px;
+}
+.discount{
+background-size: cover;
+height: 270px;
+width: 30vh;
+padding-top: 50px;
+margin-top: 60px;
+margin-right: 10px;
+}
+.innerdiv{
+    display: flex;
+    margin-left: 30px;
+   
+}
+h1{
+    padding-left: 10px;
+}
+.border{
+    border: 3.5px solid whitesmoke;
+    width: fit-content;
+}
+.brands{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 110px;  
+    margin-top: 40px;
+    background-color: lightblue;
+}
+.makeup{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    background-color: pink;
+}
+.leading-brands{
+    display: flex;
+    flex-wrap: wrap;
+  
+    margin-top: 40px;
+    background-color: orangered;
+}
+.featured-stores{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 110px;  
+    margin-top: 40px;
+    background-color: antiquewhite;
+}
